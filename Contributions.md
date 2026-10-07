@@ -1,0 +1,2 @@
+  ## Week One (07/10)
+  Created my personal repo and discussed using the issues board and the discussions feature. I suggested using streamlit as part of the discussion on what language to build it in as in my experience it is the most adaptable and produces a good interactivity for end users, it is also free to use and has the most possible add ins and a better opportunity for deeper analysis such as machine learning. The group concluded that PowerBI is the best middle ground tool as some other team members felt more comfortable using R.
